@@ -176,4 +176,8 @@
   <url><loc>https://onecalculator.site/about.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://onecalculator.site/contact.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://onecalculator.site/api.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://onecalculator.site/tools/tax-return-estimator.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://onecalculator.site/tools/income-tax-calculator.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://onecalculator.site/tools/self-employment-tax-calculator.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://onecalculator.site/tools/capital-gains-tax-calculator.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
