@@ -1,4 +1,4 @@
-{"rewrites":[{"source":"/partnerships","destination":"/partnerships.html"}],
+{
   "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
@@ -10,23 +10,13 @@
           "value": "www.onecalculator.site"
         }
       ],
-      "destination": "https://onecalculator.site/:path",
+      "destination": "https://monstercalculator.org/:path",
       "permanent": true
-    }
-  ],
-  "headers": [
+    },
     {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        }
-      ]
+      "source": "/:path(.*)",
+      "destination": "https://monstercalculator.org/:path",
+      "permanent": true
     }
   ]
 }
