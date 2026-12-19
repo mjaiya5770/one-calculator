@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/widgets/:slug",
+      "destination": "https://monstercalculator.org/tools/:slug",
+      "permanent": true
+    },
+    {
       "source": "/:path(.*)",
       "has": [
         {
